@@ -133,16 +133,3 @@ The practice focused on configuring a 2-tier WEB-WAS architecture using public a
 
 ---
 
-## GitHub Activity
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=coldbr0358&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=coldbr0358&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-## Goal
-
-I aim to steadily improve my fundamentals in programming, database, cloud computing, open source, and AI-assisted development.
-
-My GitHub is used as a portfolio to organize what I learn, practice, and build.
